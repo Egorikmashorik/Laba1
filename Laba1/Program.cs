@@ -1,18 +1,17 @@
 ﻿using System;
 
-namespace Laba1
+namespace Lab10
 {
-    class Dog
+    class Program
     {
-        public string name; 
-        public string breed; 
-        public float age;   
-
-        public Dog(string name, string breed, float age)
+        static void Main(string[] args)
         {
-            this.name = name;
-            this.breed = breed;
-            this.age = age;
+            Dog myDog = new Dog("Шарик", "Овчарка", 2.5f);
+            Console.WriteLine("Кличка: " + myDog.name);
+            Console.WriteLine("Порода: " + myDog.breed);
+            Console.WriteLine("Возраст: " + myDog.age);
+
+            Console.ReadKey();
         }
     }
 }
